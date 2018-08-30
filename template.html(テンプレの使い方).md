@@ -1,3 +1,4 @@
+* \<title\>のところも店舗名を入れてください
 * $SHOP_NAME:店舗名
 * $SHOP_ABOUT:説明
 * $SHOP_DATE:営業時間
